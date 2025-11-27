@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to Markdown Cleaner</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Text to Markdown Cleaner</h1>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Panel -->
+            <div class="panel input-panel">
+                <h2>Input</h2>
+                <div id="inputPanel" class="editor" contenteditable="true" placeholder="Paste HTML or text here..."></div>
+            </div>
+
+            <!-- Output Panel -->
+            <div class="panel output-panel">
+                <h2>Output</h2>
+                <pre id="outputPanel" class="output"><code id="outputCode"></code></pre>
+            </div>
+        </main>
+
+        <!-- Button Bar -->
+        <div class="button-bar">
+            <button id="copyBtn" class="btn btn-primary" disabled>Copy Markdown</button>
+            <button id="downloadBtn" class="btn btn-primary" disabled>Download as .md</button>
+            <button id="clearBtn" class="btn btn-secondary">Clear</button>
+        </div>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="toast"></div>
+    </div>
+
+    <!-- Vendor Libraries -->
+    <script src="vendor/turndown.min.js"></script>
+    <script src="vendor/dompurify.min.js"></script>
+
+    <!-- Application Modules -->
+    <script src="src/js/converter.js"></script>
+    <script src="src/js/clipboard.js"></script>
+    <script src="src/js/file.js"></script>
+    <script src="src/js/app.js"></script>
+</body>
+</html>

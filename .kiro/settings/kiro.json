@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "name": "Text to Markdown Cleaner",
+    "description": "A lightweight client-side web application for converting HTML and text to clean Markdown"
+  },
+  "specs": {
+    "text-markdown-cleaner": {
+      "name": "Text to Markdown Cleaner",
+      "description": "Convert pasted text and HTML to clean Markdown with real-time conversion",
+      "status": "planning"
+    }
+  },
+  "features": {
+    "autoSave": true,
+    "autoFormat": true,
+    "linting": true
+  }
+}
