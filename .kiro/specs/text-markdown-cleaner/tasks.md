@@ -80,19 +80,40 @@
     - **Property 3: Formatting Preservation**
     - **Validates: Requirements 1.4, 1.5, 3.1, 3.2, 3.3**
 
-  - [ ]* 3.4 Write property test for link and image conversion
+  - [x] 3.4 Write property test for link and image conversion
+
+
+
+
+
     - **Property 6: Link and Image Conversion**
     - **Validates: Requirements 4.3, 4.4**
 
-  - [ ]* 3.5 Write property test for code block preservation
+  - [x] 3.5 Write property test for code block preservation
+
+
+
+
+
     - **Property 7: Code Block Preservation**
     - **Validates: Requirements 4.1, 4.2**
 
-  - [ ]* 3.6 Write property test for table conversion
+  - [x] 3.6 Write property test for table conversion
+
+
+
+
+
+
     - **Property 8: Table Conversion**
     - **Validates: Requirements 8.1**
 
-  - [ ]* 3.7 Write unit tests for converter edge cases
+  - [x] 3.7 Write unit tests for converter edge cases
+
+
+
+
+
     - Test empty input handling
     - Test whitespace-only input
     - Test malformed HTML
@@ -111,11 +132,21 @@
     - Handle clipboard API errors gracefully
     - _Requirements: 5.1_
 
-  - [ ]* 4.2 Write property test for clipboard copy success
+  - [x] 4.2 Write property test for clipboard copy success
+
+
+
+
+
     - **Property 9: Clipboard Copy Success**
     - **Validates: Requirements 5.1**
+-
 
-  - [ ]* 4.3 Write unit tests for clipboard operations
+  - [x] 4.3 Write unit tests for clipboard operations
+
+
+
+
     - Test successful copy to clipboard
     - Test error handling when Clipboard API unavailable
     - _Requirements: 5.1_
@@ -132,11 +163,22 @@
     - Create blob and trigger download
     - _Requirements: 5.2_
 
-  - [ ]* 5.2 Write property test for file download generation
+  - [x] 5.2 Write property test for file download generation
+
+
+
+
+
+
     - **Property 10: File Download Generation**
     - **Validates: Requirements 5.2**
 
-  - [ ]* 5.3 Write unit tests for file operations
+
+  - [x] 5.3 Write unit tests for file operations
+
+
+
+
     - Test filename generation format
     - Test download blob creation
     - _Requirements: 5.2_
@@ -154,9 +196,13 @@
     - Apply theme to DOM elements
     - _Requirements: 6.1, 6.2, 6.3, 6.4_
 
-  - [ ]* 6.2 Write property test for theme persistence
+  - [x]* 6.2 Write property test for theme persistence
+
+
     - **Property 11: Theme Persistence**
     - **Validates: Requirements 6.4**
+
+
 
   - [ ]* 6.3 Write unit tests for theme operations
     - Test theme toggle switches between light and dark
@@ -179,12 +225,18 @@
     - Add debouncing to conversion for performance
     - _Requirements: 2.1, 2.3, 5.1, 5.2, 5.3_
 
+
+
   - [ ]* 7.2 Write property test for real-time conversion responsiveness
     - **Property 4: Real-Time Conversion Responsiveness**
+
+
     - **Validates: Requirements 2.1**
 
   - [ ]* 7.3 Write property test for empty input handling
     - **Property 5: Empty Input Handling**
+
+
     - **Validates: Requirements 2.2**
 
   - [ ]* 7.4 Write unit tests for app orchestration
@@ -201,20 +253,27 @@
 
 
 
+
   - Ensure all tests pass, ask the user if questions arise.
+
 
 - [ ]* 8.1 Write integration tests for full workflows
   - Test paste HTML → convert → copy workflow
   - Test paste HTML → convert → download workflow
   - Test theme toggle affects all UI elements
+
   - Test clear button resets state
   - _Requirements: 1.1, 5.1, 5.2, 5.3, 6.2_
 
+
+
 - [ ]* 8.2 Write property test for markdown round-trip consistency
   - **Property 2: Markdown Round-Trip Consistency**
+
   - **Validates: Requirements 1.1, 1.2**
 
-- [ ]* 8.3 Write property test for responsive layout adaptation
+- [x]* 8.3 Write property test for responsive layout adaptation
+
   - **Property 12: Responsive Layout Adaptation**
   - **Validates: Requirements 7.1, 7.2, 7.3**
 
